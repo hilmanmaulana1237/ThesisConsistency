@@ -4,13 +4,14 @@
 
 <br />
 
-<a href="#coba-cepat-via-google-colab">
+<a href="#live-deployment--pwa">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=780&height=54&lines=Thesis+Consistency+Checker%3A+Keep+Your+Research+Consistent;Autonomous+NLP+Agent+%7C+LangGraph+%2B+MiniLM+%2B+Gemini;9+Pemeriksaan+Konsistensi+(C01-C09)+Berbasis+Bukti;Progressive+Web+App+(PWA)+%26+Google+Colab+Ready" alt="Typing SVG" />
 </a>
 
 <br /><br />
 
 ![Release](https://img.shields.io/badge/Release-v1.0.0-8B5CF6?style=for-the-badge&logo=github&logoColor=white)
+![Deployed](https://img.shields.io/badge/Deployed-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-Installable-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -27,12 +28,17 @@
 [**Fitur & C01–C09**](#fitur--matriks-konsistensi) &nbsp;•&nbsp;
 [**Arsitektur**](#software-architecture) &nbsp;•&nbsp;
 [**Evaluasi**](#evaluasi--pengujian) &nbsp;•&nbsp;
+[**Live App**](#live-deployment--pwa) &nbsp;•&nbsp;
 [**Google Colab**](#coba-cepat-via-google-colab) &nbsp;•&nbsp;
 [**Cara Menjalankan**](#menjalankan-secara-lokal) &nbsp;•&nbsp;
 [**Open Source**](#open-source--kontribusi)
 
 <br />
 
+<a href="https://thesis-consistency.vercel.app/">
+  <img src="https://img.shields.io/badge/Live_App-Buka_di_Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Buka Aplikasi Live di Vercel" />
+</a>
+&nbsp;&nbsp;
 <a href="https://colab.research.google.com/drive/1oZ7_Zj4zUAt8MrKogQujF147lXgGr9h0?usp=sharing">
   <img src="https://img.shields.io/badge/Google_Colab-Buka_Demo_Langsung-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Coba Demo di Google Colab" />
 </a>
@@ -173,6 +179,15 @@ flowchart LR
 | **Uji Live Skripsi Inkonsisten (`skripsi_inkonsisten_sentimen.docx`)** | `COMPLETED` · 9 pemeriksaan (`C03`, `C04`, `C08`, `C09` terdeteksi `INCONSISTENT`), 8 tugas revisi terbuat, Assistant memanggil tools resmi |
 | **Uji Live Skripsi Konsisten (`skripsi_konsisten_sentimen.docx`)** | `COMPLETED` · 9/9 pemeriksaan berstatus `CONSISTENT`, 0 tugas revisi |
 | **Uji Browser Live Chrome (`Draft_HilmanMaulana.pdf`, 44 hlm)** | 40/40 request HTTP 200 · 0 JS console error · 12 node LangGraph selesai · 112 chunk terindeks · 7/7 pemeriksaan Bab I–III berstatus `CONSISTENT` |
+
+---
+
+# Live Deployment & PWA
+
+Aplikasi web **Thesis Consistency Checker** telah di-deploy dan dapat diakses langsung secara online:
+
+- **Live Web App (Vercel)**: [**https://thesis-consistency.vercel.app/**](https://thesis-consistency.vercel.app/)
+- Dapat langsung dibuka melalui browser desktop maupun mobile, serta dipasang sebagai **Progressive Web App (PWA)** melalui opsi **Install App / Add to Home Screen**.
 
 ---
 
