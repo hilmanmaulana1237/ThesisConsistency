@@ -1,0 +1,29 @@
+# Environment & Secrets
+.env
+*.env.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local Data & Databases
+data/uploads/*
+!data/uploads/.gitkeep
+data/chroma/
+data/*.db
+reports/*
+!reports/.gitkeep
+
+# Frontend / Node
+web/node_modules/
+web/.output/
+web/.tanstack/
+web/.vercel/
+web/dist/
+
+# Export packages
+thesis-consistency-github/
+thesis-consistency-vercel-js/
+*.zip
