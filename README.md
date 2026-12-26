@@ -35,7 +35,7 @@
 
 <br />
 
-<a href="https://thesis-consistency.vercel.app/">
+<a href="https://thesisconsistency.vercel.app/">
   <img src="https://img.shields.io/badge/Live_App-Buka_di_Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Buka Aplikasi Live di Vercel" />
 </a>
 &nbsp;&nbsp;
